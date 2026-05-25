@@ -1,0 +1,43 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: sans-serif; background: #f5f5f5; color: #222; }
+.app { max-width: 860px; margin: 0 auto; padding: 2rem 1rem; }
+h1 { font-size: 1.8rem; margin-bottom: 1.5rem; }
+h2 { font-size: 1rem; font-weight: 600; margin-bottom: 1rem; color: #555; }
+
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 1.25rem; }
+.stat { background: white; border-radius: 10px; padding: 1rem; border: 1px solid #eee; }
+.label { font-size: 12px; color: #888; margin-bottom: 4px; }
+.value { font-size: 1.5rem; font-weight: 600; }
+.red { color: #e53e3e; }
+.bold { font-weight: 600; }
+
+.alert-banner { background: #fff5f5; border: 1px solid #feb2b2; color: #c53030; 
+  padding: 0.75rem 1rem; border-radius: 8px; margin-bottom: 1rem; font-size: 14px; }
+
+.card { background: white; border-radius: 12px; border: 1px solid #eee; 
+  padding: 1.25rem; margin-bottom: 1.25rem; }
+
+.form-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.form-row input { flex: 1; min-width: 120px; padding: 8px 12px; border: 1px solid #ddd;
+  border-radius: 8px; font-size: 14px; }
+.form-row button { padding: 8px 18px; background: #2d3748; color: white; border: none;
+  border-radius: 8px; cursor: pointer; font-size: 14px; }
+.form-row button:hover { background: #1a202c; }
+.form-row button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eee; 
+  font-size: 12px; color: #888; text-transform: uppercase; }
+td { padding: 10px; border-bottom: 1px solid #f5f5f5; }
+tr.low-row { background: #fff5f5; }
+
+.badge { background: #fed7d7; color: #c53030; font-size: 11px; padding: 2px 7px; 
+  border-radius: 999px; margin-left: 6px; }
+.qty-btn { background: #f0f0f0; border: 1px solid #ddd; border-radius: 6px;
+  width: 26px; height: 26px; cursor: pointer; font-size: 16px; }
+.qty-btn:hover { background: #e2e8f0; }
+.del-btn { background: none; border: none; cursor: pointer; font-size: 16px; }
+.del-btn:hover { opacity: 0.6; }
+
+.ai-response { margin-top: 1rem; background: #f7fafc; border: 1px solid #e2e8f0;
+  border-radius: 8px; padding: 1rem; font-size: 14px; line-height: 1.7; white-space: pre-wrap; }
